@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#29483b">
 <meta name="description" content="Liblu Blaan — Blaan language, heritage, stories, folklore, and pronunciation.">
-<title>Liblu Blaan — Blaan ang tribo, Blaan din ang lengwahe ko</title>
+<title>Liblu Blaan — Blaan agu, na ye talu gu le Blaan</title>
 <style>
 :root{
   --blaan-red:#d9272e;--blaan-yellow:#f4c430;--blaan-green:#178447;--blaan-blue:#1675b9;--blaan-black:#171717;--blaan-orange:#ef7d22;--blaan-white:#fffdf7;
@@ -386,15 +386,45 @@ footer{background:#241308}
 @media(max-width:1050px){.home-dashboard-grid{grid-template-columns:1fr 1fr}.home-community-panel{grid-column:1/-1;min-height:180px}}
 @media(max-width:760px){.home-dashboard-grid{grid-template-columns:1fr}.home-community-panel{grid-column:auto}.home-feature-books{max-width:420px;margin:auto}.home-book-card{min-height:170px}}
 
+
+/* Header spacing and logo-only brand refinement */
+.topline{position:relative;z-index:31;min-height:42px;display:flex;align-items:center;justify-content:center;gap:16px;padding:6px clamp(12px,3vw,32px);flex-wrap:wrap}
+.topline-motto{display:block;text-align:center;line-height:1.25}
+.topline-actions{position:absolute;right:clamp(12px,3vw,32px);top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:10px;white-space:nowrap}
+header{position:sticky;top:0;z-index:30}
+header .nav{min-height:88px;gap:16px}
+header .brand{flex:0 0 auto;min-width:74px}
+header .brand-mark{width:76px;height:76px;object-fit:contain}
+header .navlinks{flex:1;justify-content:center;flex-wrap:wrap;row-gap:4px}
+header .nav-actions{flex:0 0 auto}
+@media(max-width:1050px){
+ .topline{justify-content:flex-start;padding-right:12px}
+ .topline-actions{position:static;transform:none;margin-left:auto}
+ header .nav{min-height:76px}
+ header .navlinks{justify-content:flex-start}
+}
+@media(max-width:760px){
+ .topline{justify-content:center;padding:7px 10px}
+ .topline-actions{margin:0 auto}
+ header .nav{min-height:68px}
+ header .brand-mark{width:58px;height:58px}
+ header .navlinks{position:absolute;top:100%;left:0;right:0;z-index:32}
+}
+
+
+.profile-panel{margin:10px 0 14px}
+.profile-details{display:flex;align-items:center;gap:14px;margin:14px 0}
+.profile-avatar{width:58px;height:58px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+.profile-role{font-size:.82rem;color:var(--forest2);font-weight:700;margin-top:3px}
+
 </style>
 </head>
 <body>
-<div class="topline"><span class="topline-motto">✥ &nbsp; Blaan ang tribo, Blaan din ang lengwahe ko &nbsp; ✥</span><span class="topline-actions">⌕ &nbsp; <button type="button" id="ownerOpenTop">♟ Login</button> &nbsp; <button type="button" id="ownerOpenTopSignup">Sign Up</button></span></div>
+<div class="topline"><span class="topline-motto">✥ &nbsp; Blaan agu, na ye talu gu le Blaan &nbsp; ✥</span><span class="topline-actions">⌕ &nbsp; <button type="button" id="ownerOpenTop">♟ Login</button> &nbsp; <button type="button" id="ownerOpenTopSignup">Sign Up</button></span></div>
 <header>
   <div class="wrap nav">
     <a class="brand" href="#home" aria-label="Liblu Blaan home">
       <img class="brand-mark" src="liblu-blaan-logo.svg" alt="" aria-hidden="true">
-      <div><div class="brand-name">Liblu Blaan</div><div class="brand-tag">Blaan ang tribo, Blaan din ang lengwahe ko</div></div>
     </a>
     <nav class="navlinks" id="navlinks" aria-label="Main navigation">
       <a href="#home">⌂ &nbsp;Home</a><a href="#heritage">▤ &nbsp;Heritage</a><a href="#stories">▣ &nbsp;Story</a><a href="#stories">◈ &nbsp;Folklore</a><a href="#dictionary">◖)) &nbsp;Sounds</a><a href="#dictionary">▤ &nbsp;Dictionary</a><a href="#timeline">▦ &nbsp;Timeline</a><a href="#newsfeed">▧ &nbsp;Newsfeed</a><a href="#about">ⓘ &nbsp;About</a>
@@ -411,7 +441,7 @@ footer{background:#241308}
     <div class="hero-copy-block">
       <span class="eyebrow">WELCOME HOME · A living home for the Blaan language</span>
       <h1><span class="hero-script">Liblu</span> <em>Blaan</em></h1>
-      <p class="hero-motto">Blaan ang tribo, Blaan din ang lengwahe ko</p><p class="hero-copy">Discover the rich heritage, stories, and beauty of the Blaan people through our language, culture, and shared wisdom.</p>
+      <p class="hero-motto">Blaan agu, na ye talu gu le Blaan</p><p class="hero-copy">Discover the rich heritage, stories, and beauty of the Blaan people through our language, culture, and shared wisdom.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#dictionary">▤ &nbsp; Explore Dictionary →</a>
         <a class="btn btn-light" href="#heritage">✿ &nbsp; Discover Our Heritage</a>
@@ -542,7 +572,7 @@ footer{background:#241308}
   <div class="about-art" aria-hidden="true">✳</div>
   <div class="about-copy"><span class="eyebrow">About Liblu Blaan</span><h2>A small step toward language preservation.</h2>
    <p><strong>Liblu Blaan</strong> ay isang digital na proyektong naglalayong magtipon at magbahagi ng mga salita, tunog, kuwento, folklore, at kaalaman tungkol sa pamana ng Blaan. Nilikha ito bilang lugar na maaaring balikan, matutuhan, at patuloy na pagyamanin.</p>
-   <div class="quote">“Blaan ang tribo, Blaan din ang lengwahe ko.”</div>
+   <div class="quote">“Blaan agu, na ye talu gu le Blaan.”</div>
    <p><strong>Created by: Floramae Malayon</strong></p>
    <p>Language and cultural entries should be shared respectfully, with clear source attribution and consultation with knowledgeable community members.</p>
   </div>
@@ -566,7 +596,7 @@ footer{background:#241308}
 <footer>
  <div class="wrap">
   <div class="footer-grid">
-   <div><a class="brand" href="#home"><img class="brand-mark" src="liblu-blaan-logo.svg" alt="" aria-hidden="true"><div><div class="brand-name">Liblu Blaan</div><div class="brand-tag">Blaan ang tribo, Blaan din ang lengwahe ko</div></div></a><p style="max-width:360px;margin-top:16px">A digital home for Blaan language, heritage, folklore, and sound.</p></div>
+   <div><a class="brand" href="#home"><img class="brand-mark" src="liblu-blaan-logo.svg" alt="" aria-hidden="true"><div><div class="brand-name">Liblu Blaan</div><div class="brand-tag">Blaan agu, na ye talu gu le Blaan</div></div></a><p style="max-width:360px;margin-top:16px">A digital home for Blaan language, heritage, folklore, and sound.</p></div>
    <div><h4>Explore</h4><div class="footer-links"><a href="#dictionary">Dictionary</a><a href="#heritage">Heritage</a><a href="#stories">Stories & Folklore</a><a href="#newsfeed">Newsfeed</a><a href="#timeline">Timeline</a></div></div>
    <div><h4>Website information</h4><div class="footer-links"><a href="#about">About the Author</a><a href="#policyModal" data-policy-open>Terms of Use</a><a href="#policyModal" data-policy-open>Privacy Policy</a><a href="#policyModal" data-policy-open>Copyright & Content Policy</a><a href="#about">Contact / About the project</a><button class="btn btn-outline" id="footerOwner" style="justify-content:flex-start;color:#f6f1e4;border-color:#637568">Editors Lounge</button></div></div>
   </div>
@@ -582,6 +612,16 @@ footer{background:#241308}
    <div class="field"><label for="ownerPassword">Password</label><input type="password" id="ownerPassword" placeholder="Password" autocomplete="current-password" required></div>
    <button class="btn btn-primary" type="submit" id="authSubmit">Log in</button> <button class="btn btn-light" type="button" id="authModeToggle">Create account</button> <button class="btn btn-outline" type="button" id="googleAuth">Continue with Google</button><p id="loginError" style="color:#9b3c32;font-size:.85rem;margin:10px 0 0" role="alert"></p>
   </form>
+  <div id="accountProfile" class="hidden" aria-live="polite">
+   <div class="lounge-panel profile-panel">
+    <span class="owner-lounge-label">✦ ACCOUNT PROFILE</span>
+    <div class="profile-details">
+     <img id="profileAvatar" class="profile-avatar hidden" alt="Profile photo">
+     <div><strong id="profileName">Signed-in user</strong><div id="profileEmail" class="legal-note"></div><div id="profileRole" class="profile-role">Community member</div></div>
+    </div>
+    <button class="btn btn-light" id="profileLogout" type="button">Log out</button>
+   </div>
+  </div>
   <div id="ownerPanel" class="hidden"><div class="lounge-panel"><span class="owner-lounge-label">✦ Editors Lounge · OWNER</span><p style="margin:10px 0 4px">Owner-only workspace. Only the authorized owner can create and edit official updates.</p><p class="legal-note" style="margin:0">Only the owner can create, edit, or delete cloud updates. Import older browser-saved posts so everyone can see them; the local backup will not be deleted.</p><button class="btn btn-light" id="syncLegacyPosts" type="button" style="margin-top:10px">Import existing browser posts to cloud</button><p id="syncStatus" class="legal-note" role="status"></p></div><div style="display:flex;gap:9px;flex-wrap:wrap"><button class="btn btn-primary" id="ownerAddWord">＋ Add word</button><button class="btn btn-primary" id="ownerAddPost">＋ Create update</button><button class="btn btn-primary" id="ownerAddTimeline">＋ Timeline item</button><button class="btn btn-light" id="ownerLogout">Log out</button></div></div>
  </div>
 </div>
@@ -981,10 +1021,58 @@ function renderTimeline(){
  const activeTimeline = cloudTimeline !== null ? cloudTimeline : timelineItems;
  $("#timelineList").innerHTML=activeTimeline.map((t,i)=>`<article class="timeline-card"><small>${escapeHTML(t.date||t.event_date||"Update")}</small><h3>${escapeHTML(t.title)}</h3><p>${escapeHTML(t.body)}</p>${ownerMode?`<button class="text-link" style="margin-top:10px" onclick="deleteTimeline(${i})">Delete item</button>`:""}</article>`).join("");
 }
-function setOwner(on){ownerMode=!!on;document.body.classList.toggle("owner-mode",ownerMode);document.querySelectorAll(".owner-action").forEach(b=>b.classList.toggle("hidden",!ownerMode));$("#ownerPanel").classList.toggle("hidden",!ownerMode);$("#ownerForm").classList.toggle("hidden",ownerMode);$("#ownerTitle").textContent=ownerMode?"Editors Lounge":"Log in / Sign up";$("#ownerOpen").textContent=currentUser?(ownerMode?"Editors Lounge":"Account / Log out"):"Log in / Sign up";renderWords();renderPosts();renderTimeline();}
+function updateAccountProfile(){
+ const profile=$("#accountProfile");
+ if(!profile) return;
+ const user=currentUser;
+ profile.classList.toggle("hidden",!user);
+ if(!user) return;
+ const meta=user.user_metadata||{};
+ const name=meta.full_name||meta.name||meta.preferred_username||(user.email?user.email.split("@")[0]:"Community member");
+ $("#profileName").textContent=name;
+ $("#profileEmail").textContent=ownerMode?(user.email||""):"Signed in";
+ $("#profileRole").textContent=ownerMode?"Authorized owner · Editor":"Community member";
+ const avatar=$("#profileAvatar"),avatarUrl=meta.avatar_url||meta.picture;
+ if(avatarUrl){avatar.src=avatarUrl;avatar.classList.remove("hidden");}else{avatar.removeAttribute("src");avatar.classList.add("hidden");}
+}
+function setOwner(on){
+ ownerMode=!!on;
+ document.body.classList.toggle("owner-mode",ownerMode);
+ document.querySelectorAll(".owner-action").forEach(b=>b.classList.toggle("hidden",!ownerMode));
+ $("#ownerPanel").classList.toggle("hidden",!ownerMode);
+ $("#ownerForm").classList.toggle("hidden",!!currentUser);
+ $("#accountProfile").classList.toggle("hidden",!currentUser);
+ $("#ownerTitle").textContent=ownerMode?"Editors Lounge":(currentUser?"My Profile":"Log in / Sign up");
+ const openButton=$("#ownerOpen");
+ if(openButton) openButton.textContent=currentUser?(ownerMode?"Editors Lounge":"My Profile"):"Log in / Sign up";
+ updateAccountProfile();
+ renderWords();renderPosts();renderTimeline();
+}
 function openModal(id){$("#"+id).classList.add("open");document.body.style.overflow="hidden";}
 function closeModal(id){$("#"+id).classList.remove("open");document.body.style.overflow="";}
-function openOwner(){ $("#loginError").textContent="";$("#ownerPassword").value="";authMode="login";$("#authSubmit").textContent="Log in";$("#authModeToggle").textContent="Create account";$("#ownerForm").classList.remove("hidden");$("#ownerPanel").classList.add("hidden");$("#ownerTitle").textContent="Log in / Sign up";openModal("ownerModal");}
+async function openOwner(){
+ $("#loginError").textContent="";
+ if(supabaseClient){
+  try{const {data}=await supabaseClient.auth.getSession();currentUser=data?.session?.user||currentUser||null;}
+  catch(e){console.warn("Could not refresh account session",e);}
+ }
+ if(currentUser){
+  const isOwner=(currentUser.email||"").toLowerCase()===AUTHORIZED_OWNER_EMAIL;
+  setOwner(isOwner);
+  if(isOwner){await refreshCommunityData();await refreshSharedContent();}
+  openModal("ownerModal");
+  return;
+ }
+ authMode="login";
+ $("#ownerPassword").value="";
+ $("#authSubmit").textContent="Log in";
+ $("#authModeToggle").textContent="Create account";
+ $("#ownerForm").classList.remove("hidden");
+ $("#accountProfile").classList.add("hidden");
+ $("#ownerPanel").classList.add("hidden");
+ $("#ownerTitle").textContent="Log in / Sign up";
+ openModal("ownerModal");
+}
 function setEditorCategories(type, selected="") {
  const select=$("#entryCategory");
  const options=type==="word"
@@ -1062,11 +1150,12 @@ $("#wordSearch").addEventListener("input",renderWords);$("#searchBtn").addEventL
 $("#wordFilters").addEventListener("click",e=>{const b=e.target.closest("[data-filter]");if(!b)return;currentFilter=b.dataset.filter;document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("active",c===b));renderWords();});
 $("#menuToggle").addEventListener("click",()=>{const n=$("#navlinks"),open=n.classList.toggle("open");$("#menuToggle").setAttribute("aria-expanded",open?"true":"false");$("#menuToggle").textContent=open?"✕":"☰";});
 $("#navlinks").addEventListener("click",e=>{if(e.target.closest("a")){$("#navlinks").classList.remove("open");$("#menuToggle").setAttribute("aria-expanded","false");$("#menuToggle").textContent="☰";}});
-$("#ownerOpen").addEventListener("click",async()=>{if(currentUser&&!ownerMode){if(confirm("Mag-log out sa account na ito?")){await supabaseClient.auth.signOut();currentUser=null;setOwner(false);}}else openOwner();});$("#footerOwner").addEventListener("click",openOwner);$("#statsOwner").addEventListener("click",openOwner);
+$("#ownerOpen").addEventListener("click",()=>openOwner());$("#footerOwner").addEventListener("click",openOwner);$("#statsOwner").addEventListener("click",openOwner);
 $("#addWordBtn").addEventListener("click",()=>openEditor("word"));$("#addPostBtn").addEventListener("click",()=>openEditor("post"));$("#addTimelineBtn").addEventListener("click",()=>openEditor("timeline"));
 $("#ownerAddWord").addEventListener("click",()=>{closeModal("ownerModal");openEditor("word")});$("#ownerAddPost").addEventListener("click",()=>{closeModal("ownerModal");openEditor("post")});$("#ownerAddTimeline").addEventListener("click",()=>{closeModal("ownerModal");openEditor("timeline")});
 $("#syncLegacyPosts").addEventListener("click",syncLegacyPostsToCloud);
 $("#ownerLogout").addEventListener("click",async()=>{if(supabaseClient)await supabaseClient.auth.signOut();currentUser=null;setOwner(false);closeModal("ownerModal")});
+$("#profileLogout").addEventListener("click",async()=>{if(supabaseClient)await supabaseClient.auth.signOut();currentUser=null;ownerMode=false;setOwner(false);closeModal("ownerModal");});
 document.querySelectorAll("[data-close]").forEach(b=>b.addEventListener("click",()=>closeModal(b.dataset.close)));
 document.querySelectorAll("[data-policy-open]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();openModal("policyModal");}));
 document.querySelectorAll(".modal-backdrop").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)closeModal(m.id)}));
@@ -1097,7 +1186,7 @@ $("#ownerForm").addEventListener("submit",async e=>{
   if(password.length<6){error.textContent="Gumamit ng password na hindi bababa sa 6 na character.";return;}
   const {data,error:signupError}=await supabaseClient.auth.signUp({email,password,options:{emailRedirectTo:location.origin+location.pathname}});
   if(signupError){error.textContent=signupError.message;return;}
-  if(data.session&&data.user){currentUser=data.user;setOwner((data.user.email||"").toLowerCase()===AUTHORIZED_OWNER_EMAIL);await refreshCommunityData();closeModal("ownerModal");}
+  if(data.session&&data.user){currentUser=data.user;setOwner((data.user.email||"").toLowerCase()===AUTHORIZED_OWNER_EMAIL);await refreshCommunityData();$("#ownerTitle").textContent=ownerMode?"Editors Lounge":"My Profile";}
   else error.textContent="Tingnan ang iyong email para sa verification link bago mag-login.";
   return;
  }
@@ -1105,7 +1194,7 @@ $("#ownerForm").addEventListener("submit",async e=>{
  if(authError){error.textContent="Login failed. Check your email/password or verify your email first.";return;}
  if(!data.session||!data.user){error.textContent="Walang active session. Subukan muli.";return;}
  currentUser=data.user;const isOwner=(data.user.email||"").toLowerCase()===AUTHORIZED_OWNER_EMAIL;
- setOwner(isOwner);await refreshCommunityData();if(isOwner)await syncLegacyLibraryToCloud();closeModal("ownerModal");
+ setOwner(isOwner);await refreshCommunityData();if(isOwner)await syncLegacyLibraryToCloud();$("#ownerTitle").textContent=isOwner?"Editors Lounge":"My Profile";
 });
 function resetAttachmentPreview(){
  pendingFile=null;pendingAttachmentUrl="";
@@ -1233,9 +1322,12 @@ if(supabaseClient){
    else setOwner(false);
  }).catch(()=>setOwner(false));
  supabaseClient.auth.onAuthStateChange((event, session)=>{
-   const user=session && session.user; currentUser=user||null;
-   if(user && (user.email||"").toLowerCase()===AUTHORIZED_OWNER_EMAIL) { setOwner(true); refreshCommunityData(); refreshSharedContent(); }
-   else { if(event==="SIGNED_OUT" || event==="USER_DELETED") currentUser=null; setOwner(false); refreshCommunityData(); }
+   const user=session && session.user;
+   currentUser=user||null;
+   const isOwner=!!user && (user.email||"").toLowerCase()===AUTHORIZED_OWNER_EMAIL;
+   setOwner(isOwner);
+   if(event==="SIGNED_OUT" || event==="USER_DELETED"){currentUser=null;setOwner(false);}
+   if(user){refreshCommunityData();if(isOwner)refreshSharedContent();}
  });
 }
 </script>
@@ -1323,10 +1415,7 @@ if(supabaseClient){
   const slot = document.getElementById('homeFeedSlot');
   if (feed && slot) slot.appendChild(feed);
   const join = document.getElementById('homeJoinLogin');
-  if (join) join.addEventListener('click', function(){
-    const login = document.getElementById('ownerOpen');
-    if (login) login.click();
-  });
+  if (join) join.addEventListener('click', function(){ openOwner(); });
 })();
 </script>
 </body>
