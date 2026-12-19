@@ -417,6 +417,38 @@ header .nav-actions{flex:0 0 auto}
 .profile-avatar{width:58px;height:58px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
 .profile-role{font-size:.82rem;color:var(--forest2);font-weight:700;margin-top:3px}
 
+
+/* Gambet Ato Blaan — standalone audio dictionary module, scoped to avoid changing Liblu Blaan styles */
+.gambet-audio{margin-top:34px;padding:clamp(20px,3vw,30px);background:linear-gradient(135deg,#fff7e9,#f1e3c9);border:1px solid #dfc49a;border-radius:18px;box-shadow:0 8px 24px rgba(79,39,13,.08)}
+.gambet-audio .gambet-heading{display:flex;align-items:flex-start;gap:14px;margin-bottom:20px}
+.gambet-audio .gambet-emblem{width:48px;height:48px;flex:0 0 48px;display:grid;place-items:center;border-radius:14px;background:#185c43;color:#fff;font-size:1.45rem;box-shadow:3px 3px 0 #d8ad53}
+.gambet-audio h3{margin:0 0 5px;color:#54280f;font:700 clamp(1.45rem,3vw,2rem) Georgia,serif}
+.gambet-audio .gambet-intro{margin:0;color:#765d4b;font-size:.91rem}
+.gambet-audio .gambet-controls{display:grid;grid-template-columns:minmax(180px,.7fr) minmax(220px,1.3fr);gap:12px;margin:18px 0}
+.gambet-audio .gambet-controls select,.gambet-audio .gambet-controls input{width:100%;min-width:0;margin:0;padding:12px 14px;border:1px solid #dfc49a;border-radius:11px;background:#fffdf8;color:#351b10;font:inherit;outline-color:#185c43}
+.gambet-audio .gambet-label{display:block;margin:0 0 6px;color:#67452d;font-size:.77rem;font-weight:800}
+.gambet-audio .gambet-field{min-width:0}
+.gambet-audio .gambet-categories{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:14px 0 22px}
+.gambet-audio .gambet-category{min-width:0;padding:12px 6px;border:1px solid #dfc49a;border-radius:11px;background:#fffdf8;color:#54280f;font-size:.8rem;font-weight:700;cursor:pointer;transition:background .15s,color .15s,transform .15s}
+.gambet-audio .gambet-category:hover{transform:translateY(-2px)}
+.gambet-audio .gambet-category.active{background:#185c43;border-color:#185c43;color:#fff}
+.gambet-audio .gambet-category span{display:block;margin-bottom:4px;font-size:1.2rem}
+.gambet-audio .gambet-results-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 10px}
+.gambet-audio .gambet-results-head h4{margin:0;color:#54280f;font:700 1.25rem Georgia,serif}
+.gambet-audio .gambet-count{color:#765d4b;font-size:.78rem}
+.gambet-audio .gambet-word-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.gambet-audio .gambet-word-card{min-width:0;padding:16px;background:#fffdf8;border:1px solid #e5cda9;border-radius:13px}
+.gambet-audio .gambet-word-card h5{margin:0 0 9px;color:#185c43;font:700 1.35rem Georgia,serif;overflow-wrap:anywhere}
+.gambet-audio .gambet-word-card p{margin:4px 0;color:#49372a;font-size:.88rem;overflow-wrap:anywhere}
+.gambet-audio .gambet-word-meta{margin-top:11px;padding-top:9px;border-top:1px solid #eee0c8;color:#806b58;font-size:.75rem}
+.gambet-audio .gambet-play{margin-top:12px;padding:10px 14px;border:0;border-radius:9px;background:#185c43;color:white;font-weight:800;cursor:pointer}
+.gambet-audio .gambet-play:hover{background:#104631}
+.gambet-audio .gambet-play:disabled{opacity:.7;cursor:wait}
+.gambet-audio .gambet-empty{grid-column:1/-1;padding:22px;text-align:center;border:1px dashed #d7bd93;border-radius:12px;color:#765d4b;background:#fffaf1;font-size:.9rem}
+.gambet-audio .gambet-verification-note{margin:16px 0 0;padding:11px 13px;border-left:3px solid #d8ad53;background:#fffaf1;color:#765d4b;font-size:.78rem}
+@media(max-width:760px){.gambet-audio .gambet-categories{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.gambet-audio{padding:17px;border-radius:14px}.gambet-audio .gambet-controls,.gambet-audio .gambet-word-list{grid-template-columns:1fr}.gambet-audio .gambet-categories{grid-template-columns:repeat(2,minmax(0,1fr))}.gambet-audio .gambet-heading{gap:11px}}
+
 </style>
 </head>
 <body>
@@ -427,7 +459,7 @@ header .nav-actions{flex:0 0 auto}
       <img class="brand-mark" src="liblu-blaan-logo.svg" alt="" aria-hidden="true">
     </a>
     <nav class="navlinks" id="navlinks" aria-label="Main navigation">
-      <a href="#home">⌂ &nbsp;Home</a><a href="#heritage">▤ &nbsp;Heritage</a><a href="#stories">▣ &nbsp;Story</a><a href="#stories">◈ &nbsp;Folklore</a><a href="#dictionary">◖)) &nbsp;Sounds</a><a href="#dictionary">▤ &nbsp;Dictionary</a><a href="#timeline">▦ &nbsp;Timeline</a><a href="#newsfeed">▧ &nbsp;Newsfeed</a><a href="#about">ⓘ &nbsp;About</a>
+      <a href="#home">⌂ &nbsp;Home</a><a href="#heritage">▤ &nbsp;Heritage</a><a href="#stories">▣ &nbsp;Story</a><a href="#stories">◈ &nbsp;Folklore</a><a href="#gambet-audio">◖)) &nbsp;Sounds</a><a href="#dictionary">▤ &nbsp;Dictionary</a><a href="#timeline">▦ &nbsp;Timeline</a><a href="#newsfeed">▧ &nbsp;Newsfeed</a><a href="#about">ⓘ &nbsp;About</a>
     </nav>
     <div class="nav-actions">
       <button class="btn btn-primary desktop-only" id="ownerOpen">Log in / Sign up</button>
@@ -485,7 +517,7 @@ header .nav-actions{flex:0 0 auto}
   <a class="home-shortcut shortcut-red" href="#heritage"><span class="shortcut-icon">▤</span><span><strong>Heritage</strong><small>Our roots and traditions</small></span><b>›</b></a>
   <a class="home-shortcut shortcut-gold" href="#stories"><span class="shortcut-icon">❧</span><span><strong>Story</strong><small>Tales of the Blaan</small></span><b>›</b></a>
   <a class="home-shortcut shortcut-green" href="#stories"><span class="shortcut-icon">◈</span><span><strong>Folklore</strong><small>Legends and myths</small></span><b>›</b></a>
-  <a class="home-shortcut shortcut-blue" href="#dictionary"><span class="shortcut-icon">◖))</span><span><strong>Sounds</strong><small>Pronunciation guide</small></span><b>›</b></a>
+  <a class="home-shortcut shortcut-blue" href="#gambet-audio"><span class="shortcut-icon">◖))</span><span><strong>Sounds</strong><small>Pronunciation guide</small></span><b>›</b></a>
   <a class="home-shortcut shortcut-orange" href="#dictionary"><span class="shortcut-icon">▤</span><span><strong>Dictionary</strong><small>Words and meanings</small></span><b>›</b></a>
  </div>
 </section>
@@ -517,6 +549,45 @@ header .nav-actions{flex:0 0 auto}
   <div class="chips" id="wordFilters"><button class="chip active" data-filter="All">All</button><button class="chip" data-filter="Animals">Animals</button><button class="chip" data-filter="Daily words">Daily words</button><button class="chip" data-filter="Culture">Culture</button></div>
   <div class="word-grid" id="wordGrid"></div>
   <div class="dictionary-posts-wrap"><div class="section-head dictionary-posts-head"><div><span class="eyebrow">Related word posts</span><h3>Dictionary Notes &amp; Updates</h3><p>Posts published in the Newsfeed under the Dictionary category.</p></div></div><div class="dictionary-posts" id="dictionaryPosts"></div></div>
+  <section class="gambet-audio" id="gambet-audio" aria-labelledby="gambetAudioTitle">
+   <div class="gambet-heading">
+    <div class="gambet-emblem" aria-hidden="true">♫</div>
+    <div>
+     <span class="eyebrow">Blaan voices · Audio archive</span>
+     <h3 id="gambetAudioTitle">Gambet Ato Blaan</h3>
+     <p class="gambet-intro">Makinig sa mga orihinal na recording ng Blaan speakers at tuklasin ang mga salita ayon sa dialect at kategorya.</p>
+    </div>
+   </div>
+   <div class="gambet-controls">
+    <div class="gambet-field">
+     <label class="gambet-label" for="gambetDialect">Piliin ang dialect</label>
+     <select id="gambetDialect">
+      <option value="All">All Blaan Dialects</option>
+      <option value="Sarangani Blaan">Sarangani Blaan</option>
+      <option value="Koronadal Blaan">Koronadal Blaan</option>
+     </select>
+    </div>
+    <div class="gambet-field">
+     <label class="gambet-label" for="gambetSearch">Maghanap ng salita</label>
+     <input id="gambetSearch" type="search" placeholder="Search Blaan / Filipino / English..." autocomplete="off">
+    </div>
+   </div>
+   <div class="gambet-results-head">
+    <h4>Mga Kategorya</h4>
+    <span class="gambet-count" id="gambetWordCount" aria-live="polite">0 recordings</span>
+   </div>
+   <div class="gambet-categories" id="gambetCategories" aria-label="Audio dictionary categories">
+    <button class="gambet-category active" type="button" data-gambet-category="All"><span>📚</span>All Words</button>
+    <button class="gambet-category" type="button" data-gambet-category="Greetings"><span>👋</span>Greetings</button>
+    <button class="gambet-category" type="button" data-gambet-category="Numbers"><span>🔢</span>Numbers</button>
+    <button class="gambet-category" type="button" data-gambet-category="Family"><span>👨‍👩‍👧</span>Family</button>
+    <button class="gambet-category" type="button" data-gambet-category="Animals"><span>🐦</span>Animals</button>
+    <button class="gambet-category" type="button" data-gambet-category="Daily Life"><span>🏡</span>Daily Life</button>
+   </div>
+   <div class="gambet-results-head"><h4>Audio Dictionary</h4><span class="gambet-count">Verified speaker recordings</span></div>
+   <div class="gambet-word-list" id="gambetWordList" aria-live="polite"></div>
+   <p class="gambet-verification-note">Ang mga entry ay dapat beripikado ng fluent Blaan speakers. Ilagay lamang ang mga salitang may kumpirmadong kahulugan, dialect, speaker attribution, at pahintulot sa paggamit ng recording.</p>
+  </section>
  </div>
 </section>
 
@@ -1418,5 +1489,150 @@ if(supabaseClient){
   if (join) join.addEventListener('click', function(){ openOwner(); });
 })();
 </script>
+
+<script>
+/* Gambet Ato Blaan — isolated audio dictionary module.
+   Add only verified entries and consented recordings to gambetAudioWords. */
+(function(){
+  const words = [
+    // Example structure (replace with verified entries):
+    // { blaan:"...", filipino:"...", english:"...", dialect:"Sarangani Blaan",
+    //   category:"Greetings", speaker:"Speaker name / approved attribution",
+    //   audio:"audio/sarangani/greetings-01.mp3" }
+  ];
+  const root = document.getElementById("gambet-audio");
+  if (!root) return;
+
+  const list = root.querySelector("#gambetWordList");
+  const search = root.querySelector("#gambetSearch");
+  const dialect = root.querySelector("#gambetDialect");
+  const count = root.querySelector("#gambetWordCount");
+  const categories = root.querySelector("#gambetCategories");
+  let activeCategory = "All";
+  let currentAudio = null;
+  let currentButton = null;
+
+  function stopCurrentAudio(){
+    if (currentAudio) {
+      currentAudio.pause();
+      currentAudio.currentTime = 0;
+    }
+    if (currentButton) {
+      currentButton.textContent = "▶ Play Recording";
+      currentButton.disabled = false;
+    }
+    currentAudio = null;
+    currentButton = null;
+  }
+
+  function safeAudioPath(value){
+    if (typeof value !== "string" || !value.trim()) return "";
+    const path = value.trim();
+    if (/^(https?:\/\/|\.{0,2}\/|audio\/)[^\s"'<>]+$/i.test(path)) return path;
+    return "";
+  }
+
+  function render(){
+    const query = search.value.trim().toLocaleLowerCase();
+    const selectedDialect = dialect.value;
+    const filtered = words.filter(item => {
+      const matchesDialect = selectedDialect === "All" || item.dialect === selectedDialect;
+      const matchesCategory = activeCategory === "All" || item.category === activeCategory;
+      const searchable = [item.blaan, item.filipino, item.english, item.dialect, item.category, item.speaker]
+        .filter(Boolean).join(" ").toLocaleLowerCase();
+      return matchesDialect && matchesCategory && searchable.includes(query);
+    });
+
+    count.textContent = filtered.length + (filtered.length === 1 ? " recording" : " recordings");
+    list.replaceChildren();
+
+    if (!filtered.length) {
+      const empty = document.createElement("div");
+      empty.className = "gambet-empty";
+      empty.textContent = words.length
+        ? "Wala pang tugmang recording. Subukang baguhin ang search, dialect, o category."
+        : "Wala pang nailalagay na verified audio recordings. Idadagdag dito ang mga salita kapag nakumpirma na ng Blaan speakers.";
+      list.appendChild(empty);
+      return;
+    }
+
+    filtered.forEach(item => {
+      const card = document.createElement("article");
+      card.className = "gambet-word-card";
+
+      const title = document.createElement("h5");
+      title.textContent = item.blaan || "Untitled entry";
+      const filipino = document.createElement("p");
+      filipino.textContent = "Filipino: " + (item.filipino || "—");
+      const english = document.createElement("p");
+      english.textContent = "English: " + (item.english || "—");
+      const meta = document.createElement("div");
+      meta.className = "gambet-word-meta";
+      meta.textContent = [item.dialect, item.category, item.speaker ? "Speaker: " + item.speaker : ""].filter(Boolean).join(" · ");
+
+      card.append(title, filipino, english, meta);
+
+      const audioPath = safeAudioPath(item.audio);
+      if (audioPath) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "gambet-play";
+        button.textContent = "▶ Play Recording";
+        button.addEventListener("click", () => playAudio(audioPath, button));
+        card.appendChild(button);
+      } else {
+        const missing = document.createElement("p");
+        missing.className = "gambet-word-meta";
+        missing.textContent = "Wala pang audio recording.";
+        card.appendChild(missing);
+      }
+      list.appendChild(card);
+    });
+  }
+
+  function playAudio(file, button){
+    if (currentButton === button && currentAudio && !currentAudio.paused) {
+      stopCurrentAudio();
+      return;
+    }
+    stopCurrentAudio();
+
+    currentAudio = new Audio(file);
+    currentButton = button;
+    button.disabled = true;
+    button.textContent = "⏳ Loading...";
+
+    currentAudio.addEventListener("ended", stopCurrentAudio, {once:true});
+    currentAudio.addEventListener("error", () => {
+      stopCurrentAudio();
+      alert("Hindi ma-play ang recording. Pakisuri kung tama ang audio file path at kung available ang file.");
+    }, {once:true});
+
+    currentAudio.play().then(() => {
+      button.disabled = false;
+      button.textContent = "⏸ Playing... (tap to stop)";
+    }).catch(() => {
+      stopCurrentAudio();
+      alert("Hindi ma-play ang recording. Pakisuri ang audio file at browser permissions.");
+    });
+  }
+
+  search.addEventListener("input", render);
+  dialect.addEventListener("change", render);
+  categories.addEventListener("click", event => {
+    const button = event.target.closest("[data-gambet-category]");
+    if (!button) return;
+    activeCategory = button.dataset.gambetCategory;
+    categories.querySelectorAll(".gambet-category").forEach(item => {
+      item.classList.toggle("active", item === button);
+    });
+    stopCurrentAudio();
+    render();
+  });
+
+  render();
+})();
+</script>
+
 </body>
 </html>
